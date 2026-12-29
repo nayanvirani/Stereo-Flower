@@ -14,14 +14,13 @@
       "blocks": {
         "slide_4zdHyH": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Textable_SFs_Launch_1_copy5_3786a612-54db-4e50-a7b9-7e28cc73e2d6.jpg",
-            "image_m": "shopify://shop_images/Textable_SFs_Launch_1_copy5_3786a612-54db-4e50-a7b9-7e28cc73e2d6.jpg",
+            "image": "shopify://shop_images/SF-WEB-r6-Banner_Desktop.jpg",
+            "image_m": "shopify://shop_images/SF-WEB-r6-Banner_Mobile.jpg",
             "image_overlay_opacity": 0,
-            "heading": "50% OFF SITEWIDE",
+            "heading": "",
             "heading_size": "h1",
-            "subheading": "<strong>Happy Sober-ish October! Discount applied automatically.</strong>",
+            "subheading": "",
             "button_label": "",
             "link": "shopify://collections/stereo-flower-thc-infused-sparkling-teas",
             "button_style_secondary": false,
@@ -54,6 +53,7 @@
     },
     "featured_collection": {
       "type": "featured-collection",
+      "disabled": true,
       "custom_css": [
         "h2.title {letter-spacing: -0.04em; color: #4a4a4a; font-weight: bold; line-height: 100%;}",
         "@media (min-width: 750px) {/*h2.title {font-size: 69px; }*/}"
@@ -315,6 +315,7 @@
         "content_KfrUiD",
         "button_FCtYjY"
       ],
+      "disabled": true,
       "name": "NV: Order the set",
       "settings": {
         "image": "shopify://shop_images/HWD-SF-ASSETS-03.webp",

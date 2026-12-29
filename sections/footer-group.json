@@ -42,6 +42,7 @@
         },
         "menu_cdHidz": {
           "type": "menu",
+          "disabled": true,
           "settings": {
             "title": "SHOP",
             "menu": "footer-shop"
