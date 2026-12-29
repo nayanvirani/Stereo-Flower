@@ -50,7 +50,7 @@
         "menu_color_scheme": "scheme-4f3d9e60-495d-4d2c-aafd-1b45275416e2",
         "enable_country_selector": true,
         "enable_language_selector": true,
-        "enable_customer_avatar": true,
+        "enable_customer_avatar": false,
         "margin_bottom": 0,
         "padding_top": 12,
         "padding_bottom": 12
