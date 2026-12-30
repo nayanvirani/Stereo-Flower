@@ -15,8 +15,8 @@
         "slide_4zdHyH": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/SF-WEB-r6-Banner_Desktop_8b80c2b8-2d12-41ec-83b8-14831d61fce7.jpg",
-            "image_m": "shopify://shop_images/SF-WEB-r6-Banner_Mobile_f0507979-9440-4179-b226-bd335aac2f84.jpg",
+            "image": "shopify://shop_images/SF-WEB-r6-Banner_Desktop_copy_2.jpg",
+            "image_m": "shopify://shop_images/SF-WEB-r6-Banner_Mobile_copy_2.jpg",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h1",
@@ -126,6 +126,7 @@
         "item_C66hAB",
         "item_6CREXH"
       ],
+      "disabled": true,
       "name": "NV: THC Adaptogen Infused",
       "settings": {
         "title": "THC & Adaptogen Infused",
@@ -190,6 +191,7 @@
         "leftitem_p3hDPd",
         "rightitem_VEmkfh"
       ],
+      "disabled": true,
       "name": "NV: Match Flavors",
       "settings": {
         "title": "MATCH ANY FLAVOR TO YOUR FREQUENCY",
@@ -372,6 +374,7 @@
         "image_E8qUwE",
         "image_nCGrak"
       ],
+      "disabled": true,
       "name": "NV: Trust builders",
       "settings": {
         "heading": "",

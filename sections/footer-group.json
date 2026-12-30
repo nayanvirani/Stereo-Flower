@@ -13,6 +13,7 @@
   "sections": {
     "nv_footer_top_TYVEkq": {
       "type": "nv-footer-top",
+      "disabled": true,
       "name": "NV: Footer top",
       "settings": {
         "title": "STEREO FLOWER",
